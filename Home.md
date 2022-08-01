@@ -6,7 +6,7 @@ This is the Wiki for the DOSLITE Project, maintained by its current developer.
 
 DOSLITE aims to replace components of MS-DOS piece by piece, eventually to include the kernel.  Although the DOSLITE components generally are meant to implement the versions of commands from MS-DOS 6.21 or PC DOS 7.0, they are also intended to be compatible with versions of either operating system down to version 3.3 with minimal degradation of functionality.
 
-More importantly, however, in line with the concept of (software freedom)https://en.wikipedia.org/wiki/Free_software#Definition_and_the_Four_Essential_Freedoms_of_Free_Software], DOSLITE is also made fully available to the power user to use, share, and improve (in any combination) as the user pleases.
+More importantly, however, in line with the concept of [software freedom](https://en.wikipedia.org/wiki/Free_software#Definition_and_the_Four_Essential_Freedoms_of_Free_Software), DOSLITE is also made fully available to the power user to use, share, and improve (in any combination) as the user pleases.
 
 Generally, if a utility is complete, this means it will be fully functional at the same level as MS-DOS 6.21 (or, if it does not exist on MS-DOS, PC DOS 7.0).  There are some cases where a PC DOS 7.0 version of a utility will have functionality that the DOSLITE version does not.  Generally, if you know how to use or have documentation for the MS-DOS version of the utility, it will apply to DOSLITE.
 
