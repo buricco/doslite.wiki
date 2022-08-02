@@ -25,3 +25,13 @@ If the reference to software freedom makes DOSLITE sound a lot like [FreeDOS](ht
 The similarity ends there: where FreeDOS is the "GNU" of MS-DOS clones, DOSLITE aims to be the "BSD".  As one example, FreeDOS applications are often bigger but more powerful versions of those from MS-DOS, while their DOSLITE counterparts aim to be exactly as powerful as those of MS-DOS and, often, smaller.  "Codegolfing", or the process of whittling away code to produce the smallest result, is not uncommon.
 
 The "BSD" analogy regarding DOSLITE extends to the licensing.  If code is given to me and I am unable to use it under terms comparable to the standard BSD license (such as the modified UIUC license I use for most of my code, or the MIT license used for the opened MS-DOS 2.11 source, some of which has indeed been incorporated into DOSLITE), I will not incorporate it into the project.
+
+## Why no kernel yet? / Why is this mostly high-level stuff?
+
+This is, admittedly, a common failure mode of these projects.  Unfortunately, I'm not very well versed in that kind of programming.
+
+The best I can hope for right now is to try to figure out ways to improve the MS-DOS 2.11 kernel (which would not actually save that much work, I suspect), to gradually bring it up to 3.31 and then 6.0 level.  Alternatively someone could Chinese-wall the 6.0 source code ("explain it to me like I'm 15").
+
+I wrote a COMMAND.COM clone 20 years ago, and it is too buggy to use.  I wrote part of one recently, and it is even worse.  Perhaps my best bet is, again, to try to hack the 2.11 version - and again I've done this, but I'm having trouble figuring out how to implement the most important parts because I am a C programmer, not an ASM programmer.  I've had to learn ASM in order to get the size of these tools down.
+
+I'm trying to figure out from other people's _freely available_ code how to do other important things.  There is a FORMAT command I can use but I want to rewrite it in assembler to save space, and the code is too messy for me to understand.  I cannot understand the code of Ranish Partition Manager, which is public-domain, and my best bet at understanding the necessaries of implementing FDISK.
